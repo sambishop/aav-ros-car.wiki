@@ -1,0 +1,1 @@
+The Separating Axis Theorem (SAT) algorithm is a very fast method for checking to see if two convex polygons overlap.  A good description can be found here: http://www.dyn4j.org/2010/01/sat/.
