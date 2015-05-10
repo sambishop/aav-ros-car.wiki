@@ -19,3 +19,5 @@ I have a new BBB, and these are my notes on what I've done.
   * Image description: BBB Rev C (4GB eMMC) 4GB eMMC Flasher
   * Image URL: https://rcn-ee.com/rootfs/bb.org/release/2015-03-01/lxde-4gb/BBB-eMMC-flasher-debian-7.8-lxde-4gb-armhf-2015-03-01-4gb.img.xz
 * Wrote image to Class 10 16GB MicroSD card.
+* `sudo apt-get update`
+* `sudo apt-get upgrade`
