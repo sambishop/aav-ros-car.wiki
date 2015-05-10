@@ -9,3 +9,10 @@ I follow the instructions under "eMMC: BeagleBone Black" here: http://elinux.org
 Enabling UART1 is done like this:
 
     echo BB-UART1 > /sys/devices/bone_capemgr.*/slots
+
+## Bring-up Notes
+I have a new BBB, and these are my notes on what I've done.
+* Installed 7-Zip on Windows 8.1 PC: http://www.7-zip.org/.
+* Installed Win32 Disk Imager: http://sourceforge.net/projects/win32diskimager/.
+* Downloaded latest BBB image from here: http://beagleboard.org/latest-images.  (http://debian.beagleboard.org/images/bone-debian-7.8-lxde-4gb-armhf-2015-03-01-4gb.img.xz)
+* Wrote image to Class 10 16GB MicroSD card.
