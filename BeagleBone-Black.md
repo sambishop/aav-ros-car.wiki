@@ -11,7 +11,7 @@ Enabling UART1 is done like this:
     echo BB-UART1 > /sys/devices/bone_capemgr.*/slots
 
 ## Bring-up Notes
-I have a new BBB, and these are my notes on what I've done.
+I have a new BBB, and these are my notes on what I've done.  A huge difference from what I've done before is that I'm sticking with Debian instead of switching to Ubuntu.  Debian is better supported, and compiling the core of ROS for Debian is trivial.
 * Installed 7-Zip on Windows 8.1 PC: http://www.7-zip.org/.
 * Installed Win32 Disk Imager: http://sourceforge.net/projects/win32diskimager/.
 * Downloaded latest "flasher" BBB image.
