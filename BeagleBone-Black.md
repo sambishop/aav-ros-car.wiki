@@ -14,5 +14,8 @@ Enabling UART1 is done like this:
 I have a new BBB, and these are my notes on what I've done.
 * Installed 7-Zip on Windows 8.1 PC: http://www.7-zip.org/.
 * Installed Win32 Disk Imager: http://sourceforge.net/projects/win32diskimager/.
-* Downloaded latest BBB image from here: http://beagleboard.org/latest-images.  (http://debian.beagleboard.org/images/bone-debian-7.8-lxde-4gb-armhf-2015-03-01-4gb.img.xz)
+* Downloaded latest "flasher" BBB image.
+  * Page URL: http://elinux.org/Beagleboard:BeagleBoneBlack_Debian
+  * Image description: BBB Rev C (4GB eMMC) 4GB eMMC Flasher
+  * Image URL: https://rcn-ee.com/rootfs/bb.org/release/2015-03-01/lxde-4gb/BBB-eMMC-flasher-debian-7.8-lxde-4gb-armhf-2015-03-01-4gb.img.xz
 * Wrote image to Class 10 16GB MicroSD card.
