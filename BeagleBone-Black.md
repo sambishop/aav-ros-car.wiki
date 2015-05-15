@@ -11,7 +11,8 @@ Enabling UART1 is done like this:
     echo BB-UART1 > /sys/devices/bone_capemgr.*/slots
 
 ## Bring-up Notes
-I have a new BBB, and these are my notes on what I've done.  A huge difference from what I've done before is that I'm sticking with Debian instead of switching to Ubuntu.  Debian is the default, supported OS for the BeagleBone Black, and compiling the core of ROS for Debian is trivial.
+I have a new BBB, and these are my notes on what I've done.  A huge difference from what I've done before is that I'm sticking with Debian instead of switching to Ubuntu.  Debian is the default, supported OS for the BeagleBone Black, and compiling the core of ROS is trivial.
+### Installation
 * Installed 7-Zip on Windows 8.1 PC: http://www.7-zip.org/.
 * Installed Win32 Disk Imager: http://sourceforge.net/projects/win32diskimager/.
 * Downloaded latest "flasher" BBB image.
@@ -19,6 +20,7 @@ I have a new BBB, and these are my notes on what I've done.  A huge difference f
   * Image description: BBB Rev C (4GB eMMC) 4GB eMMC Flasher
   * Image URL: https://rcn-ee.com/rootfs/bb.org/release/2015-03-01/lxde-4gb/BBB-eMMC-flasher-debian-7.8-lxde-4gb-armhf-2015-03-01-4gb.img.xz
 * Wrote image to Class 10 16GB MicroSD card.
+### Wifi Configuration
 * `sudo apt-get update`
 * `sudo apt-get upgrade`
 * Edited `/boot/uEnv.txt`.  Uncommented the line that disables the HDMI port.  This reduces interference with the Wifi adapter I plug into the USB port.
