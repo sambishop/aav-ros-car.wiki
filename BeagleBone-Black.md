@@ -19,3 +19,9 @@ I have a new BBB, and these are my notes on what I've done.  A huge difference f
 * `sudo apt-get upgrade`
 * Edited `/boot/uEnv.txt`.  Uncommented the line that disables the HDMI port.  This reduces interference with the Wifi adapter I plug into the USB port.
 * Edited `/etc/network/interfaces`.  Uncommented the lines configuring `wlan0`.
+
+### I/O Configuration
+* `cd /opt/source/beaglebone-universal-io`
+* `sudo git pull origin master`
+* `sudo make install`
+* `sudo sh -c 'echo cape-univ-hdmi > /sys/devices/bone_capemgr.9/slots'`
