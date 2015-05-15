@@ -23,3 +23,10 @@ I have a new BBB, and these are my notes on what I've done.  A huge difference f
 * `sudo apt-get upgrade`
 * Edited `/boot/uEnv.txt`.  Uncommented the line that disables the HDMI port.  This reduces interference with the Wifi adapter I plug into the USB port.
 * Edited `/etc/network/interfaces`.  Uncommented the lines configuring `wlan0`.
+* `cd /opt/scripts/tools/`
+* `sudo ./update_kernel.sh`
+* `ntpdate -b -s -u pool.ntp.org`
+* `git clone https://github.com/adafruit/wifi-reset.git`
+* `cd wifi-reset/`
+* `chmod +x install.sh`
+* `sudo ./install.sh`
