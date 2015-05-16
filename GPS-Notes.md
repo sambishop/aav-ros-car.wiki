@@ -12,3 +12,4 @@ protocol documentation (revision 0.71): https://gpsd.googlecode.com/files/MTK_NM
 
 ##Using GPSD to talk to the Receiver
 gpsd -N -D3 -F /var/run/gpsd.sock /dev/ttyO1
+gpsmon /dev/ttyO1
