@@ -19,8 +19,6 @@ I have a new BBB, and these are my notes on what I've done.  A huge difference f
 * Edited my .bashrc and enabled the "ll -> ls -l" alias and removed the username and hostname from the shell prompt.
 
 ### Wifi Configuration
-* `sudo apt-get update`
-* `sudo apt-get upgrade`
 * Edited `/boot/uEnv.txt`.  Uncommented the line that disables the HDMI port.  This reduces interference with the Wifi adapter I plug into the USB port.
 * Edited `/etc/network/interfaces`.  Uncommented the lines configuring `wlan0`.  Set the username and password.
 
