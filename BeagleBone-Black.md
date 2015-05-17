@@ -42,12 +42,12 @@ Working from the instructions at http://wiki.ros.org/indigo/Installation/Debian,
 * `sudo pip install -U rosdep rosinstall_generator wstool rosinstall`
 * `sudo rosdep init`
 * `rosdep update`
-* `sudo apt-get install cmake checkinstall python-empy python-nose libgtest-dev`
+* `sudo apt-get install cmake checkinstall python-empy python-nose libgtest-dev libtinyxml-dev libboost-all-dev liblz4-dev libbz2-dev`
 * `mkdir ~/ros_catkin_ws/external_src`
 * `cd ~/ros_catkin_ws/external_src`
-* `sudo apt-get install libboost-system-dev libboost-thread-dev`
 * `git clone https://github.com/ros/console_bridge.git`
 * `cd console_bridge`
 * `cmake .`
 * `sudo checkinstall make install`
+* `cd ~/ros_catkin_ws`
 * `sudo ./src/catkin/bin/catkin_make_isolated --install -DCMAKE_BUILD_TYPE=Release --install-space /opt/ros/indigo`
