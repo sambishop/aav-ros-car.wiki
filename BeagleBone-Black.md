@@ -26,7 +26,6 @@ I have a new BBB, and these are my notes on what I've done.  A huge difference f
 * `cd /opt/source/beaglebone-universal-io`
 * `sudo git pull origin master`
 * `sudo make install`
-* `sudo sh -c 'echo cape-univ-hdmi > /sys/devices/bone_capemgr.9/slots'`
 
 ### GPS Configuration
 * `sudo apt-get install gpsd gpsd-clients`
