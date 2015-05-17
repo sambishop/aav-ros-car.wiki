@@ -3,7 +3,7 @@
 Linux kernel support for the BeagleBone Black has been the most challenging part of this project.  Nearly all tutorials and documentation describe use of "capemgr", a kernel module that allows you to manipulate the device tree dynamically.  However, capemgr hasn't been available since version 3.8.  My approach now is to stick with a Linux install that uses a version 3.8 kernel, though there isn't an ARM version of Ubuntu supported by the ROS community that uses a 3.8 kernel.
 
 ## Bring-up Notes
-I have a new BBB, and these are my notes on what I've done.  A huge difference from what I've done before is that I'm sticking with Debian instead of switching to Ubuntu.  Debian is the default, supported OS for the BeagleBone Black, and compiling the core of ROS is trivial.
+I have a new BBB, and these are my notes on what I've done.  A huge difference from what I've done before is that I'm sticking with Debian instead of switching to Ubuntu.  Debian is the default, supported OS for the BeagleBone Black, and compiling the core of ROS is documented and supported.
 
 ### Installation
 * Installed 7-Zip on Windows 8.1 PC: http://www.7-zip.org/.
@@ -29,3 +29,6 @@ I have a new BBB, and these are my notes on what I've done.  A huge difference f
 
 ### GPS Configuration
 * `sudo apt-get install gpsd gpsd-clients`
+
+### ROS Compilation/Installation
+I followed the instructions here to install the **ROS-Comm** packages: http://wiki.ros.org/indigo/Installation/Debian.
