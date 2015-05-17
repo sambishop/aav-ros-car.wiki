@@ -13,6 +13,7 @@ I have a new BBB, and these are my notes on what I've done.  A huge difference f
   * Image description: BBB Rev C (4GB eMMC) 4GB eMMC Flasher
   * Image URL: https://rcn-ee.com/rootfs/bb.org/release/2015-03-01/lxde-4gb/BBB-eMMC-flasher-debian-7.8-lxde-4gb-armhf-2015-03-01-4gb.img.xz
 * Wrote image to Class 10 16GB MicroSD card.
+* Powered down BBB.  Inserted SD card.  Held down "User Boot" button (the button nearest the SD card slot) and connected the USB cable used to power the BBB.  Held the button down until the "Knight Rider" pattern started on the blue LEDs above the USB connector.
 
 ### Shell Customization
 * Edited my .bashrc and enabled the "ll -> ls -l" alias and removed the username and hostname from the shell prompt.
