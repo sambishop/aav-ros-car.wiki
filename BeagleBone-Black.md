@@ -31,4 +31,23 @@ I have a new BBB, and these are my notes on what I've done.  A huge difference f
 * `sudo apt-get install gpsd gpsd-clients`
 
 ### ROS Compilation/Installation
-I followed the instructions here to install the **ROS-Comm** packages: http://wiki.ros.org/indigo/Installation/Debian.  (I had to run `sudo /usr/bin/easy_install pip` instead of `sudo easy_install pip` though.)
+Working from the instructions at http://wiki.ros.org/indigo/Installation/Debian, I did the following:
+* `sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu wheezy main" > /etc/apt/sources.list.d/ros-latest.list'`
+* `wget https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -O - | sudo apt-key add -`
+* `sudo sh -c 'echo "deb http://http.debian.net/debian wheezy-backports main" > /etc/apt/sources.list.d/backports.list'`
+* `sudo apt-get update`
+* `sudo apt-get upgrade`
+* `sudo apt-get install python-setuptools`
+* `sudo /usr/bin/easy_install pip`
+* `sudo pip install -U rosdep rosinstall_generator wstool rosinstall`
+* `sudo rosdep init`
+* `rosdep update`
+* `sudo apt-get install cmake checkinstall python-empy python-nose`
+* `mkdir ~/ros_catkin_ws/external_src`
+* `cd ~/ros_catkin_ws/external_src`
+* `sudo apt-get install libboost-system-dev libboost-thread-dev`
+* `git clone https://github.com/ros/console_bridge.git`
+* `cd console_bridge`
+* `cmake .`
+* `sudo checkinstall make install`
+* `sudo ./src/catkin/bin/catkin_make_isolated --install -DCMAKE_BUILD_TYPE=Release --install-space /opt/ros/indigo`
