@@ -31,4 +31,4 @@ I have a new BBB, and these are my notes on what I've done.  A huge difference f
 * `sudo apt-get install gpsd gpsd-clients`
 
 ### ROS Compilation/Installation
-I followed the instructions here to install the **ROS-Comm** packages: http://wiki.ros.org/indigo/Installation/Debian.
+I followed the instructions here to install the **ROS-Comm** packages: http://wiki.ros.org/indigo/Installation/Debian.  (I had to run `sudo /usr/bin/easy_install pip` instead of `sudo easy_install pip` though.)
