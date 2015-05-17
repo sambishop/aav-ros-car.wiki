@@ -42,7 +42,7 @@ Working from the instructions at http://wiki.ros.org/indigo/Installation/Debian,
 * `sudo pip install -U rosdep rosinstall_generator wstool rosinstall`
 * `sudo rosdep init`
 * `rosdep update`
-* `sudo apt-get install cmake checkinstall python-empy python-nose`
+* `sudo apt-get install cmake checkinstall python-empy python-nose libgtest-dev`
 * `mkdir ~/ros_catkin_ws/external_src`
 * `cd ~/ros_catkin_ws/external_src`
 * `sudo apt-get install libboost-system-dev libboost-thread-dev`
