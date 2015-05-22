@@ -54,3 +54,4 @@ Working from the instructions at http://wiki.ros.org/indigo/Installation/Debian,
 * `sudo checkinstall make install`
 * `cd ~/ros_catkin_ws`
 * `sudo ./src/catkin/bin/catkin_make_isolated --install -DCMAKE_BUILD_TYPE=Release --install-space /opt/ros/indigo`
+* Added `source /opt/ros/indigo/setup.bash` to the end of my `.bashrc`.
