@@ -16,7 +16,10 @@ I have a new BBB, and these are my notes on what I've done.  A huge difference f
 * Powered down BBB.  Inserted SD card.  Held down "User Boot" button (the button nearest the SD card slot) and connected the USB cable used to power the BBB.  Held the button down until the "Knight Rider" pattern started on the blue LEDs above the USB connector.  The BBB shut itself down when the reprogramming was finished.
 
 ### Shell Customization
-* Edited my .bashrc and enabled the "ll -> ls -l" alias and removed the username and hostname from the shell prompt.
+* Edited my .bashrc: (root and non-root users)
+    * Enabled the "ll -> ls -l" alias.
+    * Removed the username and hostname from the shell prompt.
+    * Set the `VISUAL` environment variable to `vim`.
 
 ### Wifi Configuration
 * Edited `/boot/uEnv.txt`.  Uncommented the line that disables the HDMI port.  This reduces interference with the Wifi adapter I plug into the USB port.
