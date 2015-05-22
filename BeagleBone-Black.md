@@ -64,7 +64,7 @@ Working from the instructions at http://wiki.ros.org/indigo/Installation/Debian,
 * `cd ..`
 * `catkin_make`
 * `sudo bash`
-* `catkin_make -DCMAKE_INSTALL_PREFIX=/opt/indigo install`
+* `catkin_make -DCMAKE_INSTALL_PREFIX=/opt/ros/indigo install`
 
 ### Build and Install razor_imu_9dof
 * `mkdir -p razor_ws/src`
@@ -74,4 +74,7 @@ Working from the instructions at http://wiki.ros.org/indigo/Installation/Debian,
 * `cd ..`
 * `catkin_make`
 * `sudo bash`
-* `catkin_make -DCMAKE_INSTALL_PREFIX=/opt/indigo install`
+* `catkin_make -DCMAKE_INSTALL_PREFIX=/opt/ros/indigo install`
+* `cd /opt/ros/indigo/share/razor_imu_9dof/config`
+* `cp razor.yaml my_razor.yaml`
+* `apt-get install python-netifaces`
