@@ -56,11 +56,21 @@ Working from the instructions at http://wiki.ros.org/indigo/Installation/Debian,
 * `sudo ./src/catkin/bin/catkin_make_isolated --install -DCMAKE_BUILD_TYPE=Release --install-space /opt/ros/indigo`
 * Added `source /opt/ros/indigo/setup.bash` to the end of my `.bashrc`.  (Root and non-root user.)
 
-### Build and Install sensor_msgs
+### Build and Install common_msgs
 * `mkdir -p common_msgs/src`
 * `cd common_msgs/src`
 * `catkin_init_workspace`
 * `git clone https://github.com/ros/common_msgs`
+* `cd ..`
+* `catkin_make`
+* `sudo bash`
+* `catkin_make -DCMAKE_INSTALL_PREFIX=/opt/ros/indigo install`
+
+### Build and Install tf
+* `mkdir -p tf/src`
+* `cd tf/src`
+* `catkin_init_workspace`
+* `git clone https://github.com/ros/geometry`
 * `cd ..`
 * `catkin_make`
 * `sudo bash`
