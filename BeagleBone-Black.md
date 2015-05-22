@@ -55,3 +55,8 @@ Working from the instructions at http://wiki.ros.org/indigo/Installation/Debian,
 * `cd ~/ros_catkin_ws`
 * `sudo ./src/catkin/bin/catkin_make_isolated --install -DCMAKE_BUILD_TYPE=Release --install-space /opt/ros/indigo`
 * Added `source /opt/ros/indigo/setup.bash` to the end of my `.bashrc`.
+
+### Build and Install razor_imu_9dof
+* `mkdir -p razor_ws/src`
+* `cd razor_ws/src`
+* `catkin_init_workspace`
