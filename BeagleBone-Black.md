@@ -54,9 +54,24 @@ Working from the instructions at http://wiki.ros.org/indigo/Installation/Debian,
 * `sudo checkinstall make install`
 * `cd ~/ros_catkin_ws`
 * `sudo ./src/catkin/bin/catkin_make_isolated --install -DCMAKE_BUILD_TYPE=Release --install-space /opt/ros/indigo`
-* Added `source /opt/ros/indigo/setup.bash` to the end of my `.bashrc`.
+* Added `source /opt/ros/indigo/setup.bash` to the end of my `.bashrc`.  (Root and non-root user.)
+
+### Build and Install dynamic_reconfigure
+* `mkdir -p dynamic_reconfigure_ws/src`
+* `cd dynamic_reconfigure_ws/src`
+* `catkin_init_workspace`
+* `git clone https://github.com/ros/dynamic_reconfigure`
+* `cd ..`
+* `catkin_make`
+* `sudo bash`
+* `catkin_make -DCMAKE_INSTALL_PREFIX=/opt/indigo install`
 
 ### Build and Install razor_imu_9dof
 * `mkdir -p razor_ws/src`
 * `cd razor_ws/src`
 * `catkin_init_workspace`
+* `git clone https://github.com/KristofRobot/razor_imu_9dof.git`
+* `cd ..`
+* `catkin_make`
+* `sudo bash`
+* `catkin_make -DCMAKE_INSTALL_PREFIX=/opt/indigo install`
