@@ -66,6 +66,16 @@ Working from the instructions at http://wiki.ros.org/indigo/Installation/Debian,
 * `sudo bash`
 * `catkin_make -DCMAKE_INSTALL_PREFIX=/opt/ros/indigo install`
 
+### Build and Install Orocos KDL
+* `mkdir -p orocos_kdl_ws/src`
+* `cd orocos_kdl_ws/src`
+* `catkin_init_workspace`
+* `git clone https://github.com/orocos/orocos_kinematics_dynamics`
+* `cd ..`
+* `catkin_make`
+* `sudo bash`
+* `catkin_make -DCMAKE_INSTALL_PREFIX=/opt/ros/indigo install`
+
 ### Build and Install tf
 * `mkdir -p tf_ws/src`
 * `cd tf_ws/src`
