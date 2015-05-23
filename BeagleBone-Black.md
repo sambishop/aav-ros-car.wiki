@@ -57,8 +57,8 @@ Working from the instructions at http://wiki.ros.org/indigo/Installation/Debian,
 * Added `source /opt/ros/indigo/setup.bash` to the end of my `.bashrc`.  (Root and non-root user.)
 
 ### Build and Install common_msgs
-* `mkdir -p common_msgs/src`
-* `cd common_msgs/src`
+* `mkdir -p common_msgs_ws/src`
+* `cd common_msgs_ws/src`
 * `catkin_init_workspace`
 * `git clone https://github.com/ros/common_msgs`
 * `cd ..`
@@ -67,8 +67,8 @@ Working from the instructions at http://wiki.ros.org/indigo/Installation/Debian,
 * `catkin_make -DCMAKE_INSTALL_PREFIX=/opt/ros/indigo install`
 
 ### Build and Install tf
-* `mkdir -p tf/src`
-* `cd tf/src`
+* `mkdir -p tf_ws/src`
+* `cd tf_ws/src`
 * `catkin_init_workspace`
 * `git clone https://github.com/ros/geometry`
 * `cd ..`
