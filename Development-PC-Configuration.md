@@ -1,8 +1,9 @@
-* Install ROS.
-* Install and configure vim.
+* Install Ubuntu 14.04 (Trusty Tahr)
+* Install ROS Jade.
+* Install and configure vim:
   * `sudo apt-get install vim`
   * Create a `.vimrc` file, starting with [this template](http://vim.wikia.com/wiki/Example_vimrc).
   * `set background=dark`
   * Set tab-stops and shift-widths to 2, instead of 4.
 * `sudo apt-get install git`
-* `sudo apt-get install ros-<$DISTRIBUTION>-ackermann-msgs`
+* `sudo apt-get install ros-jade-ackermann-msgs`
