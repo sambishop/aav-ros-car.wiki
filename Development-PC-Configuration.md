@@ -7,3 +7,4 @@
 * Install ROS Jade
 * `sudo apt-get install ros-jade-ackermann-msgs`
 * `sudo apt-get install git`
+* `sudo apt-get install libgsl0-dev`
