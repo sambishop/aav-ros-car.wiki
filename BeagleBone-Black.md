@@ -1,5 +1,35 @@
 # Notes on OS installation, etc.
 
+Linux kernel support for the BeagleBone Black has been the most challenging part of this project.  Nearly all tutorials and documentation describe use of "capemgr", a kernel module that allows you to manipulate the device tree easily and dynamically.  However, capemgr hasn't been available since version 3.8.
+
+### OS Installation
+Installed Ubuntu 14.04.03 (Trusty Tahr).
+* Changed password of `ubuntu` user
+* `sudo apt-get install vim`
+
+### Shell Customization
+* Edited my .bashrc:
+    * Removed the username and hostname from the shell prompt.
+    * Set the `VISUAL` environment variable to `vim`.
+
+### Install ROS Jade
+
+### Wifi Configuration
+* Edited `/etc/network/interfaces`.  Uncommented the lines configuring `wlan0`.  Set the SSID and password.
+
+### I/O Configuration
+* `cd /opt/source/beaglebone-universal-io`
+* `sudo git pull origin master`
+* `sudo make install`
+
+### GPS Configuration
+* `sudo apt-get install gpsd`
+
+`sudo apt-get install device-tree-compiler`
+
+
+# Notes on OS installation, etc.
+
 Linux kernel support for the BeagleBone Black has been the most challenging part of this project.  Nearly all tutorials and documentation describe use of "capemgr", a kernel module that allows you to manipulate the device tree dynamically.  However, capemgr hasn't been available since version 3.8.  My approach now is to stick with a Linux install that uses a version 3.8 kernel, though there isn't an ARM version of Ubuntu supported by the ROS community that uses a 3.8 kernel.
 
 ## Bring-up Notes
@@ -108,32 +138,3 @@ Working from the instructions at http://wiki.ros.org/indigo/Installation/Debian,
 * `cd /opt/ros/indigo/share/razor_imu_9dof/config`
 * `cp razor.yaml my_razor.yaml`
 * `apt-get install python-netifaces`
-
-# Notes on OS installation, etc.
-
-Linux kernel support for the BeagleBone Black has been the most challenging part of this project.  Nearly all tutorials and documentation describe use of "capemgr", a kernel module that allows you to manipulate the device tree easily and dynamically.  However, capemgr hasn't been available since version 3.8.
-
-### OS Installation
-Installed Ubuntu 14.04.03 (Trusty Tahr).
-* Changed password of `ubuntu` user
-* `sudo apt-get install vim`
-
-### Shell Customization
-* Edited my .bashrc:
-    * Removed the username and hostname from the shell prompt.
-    * Set the `VISUAL` environment variable to `vim`.
-
-### Install ROS Jade
-
-### Wifi Configuration
-* Edited `/etc/network/interfaces`.  Uncommented the lines configuring `wlan0`.  Set the SSID and password.
-
-### I/O Configuration
-* `cd /opt/source/beaglebone-universal-io`
-* `sudo git pull origin master`
-* `sudo make install`
-
-### GPS Configuration
-* `sudo apt-get install gpsd`
-
-`sudo apt-get install device-tree-compiler`
