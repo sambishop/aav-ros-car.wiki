@@ -5,7 +5,12 @@ Linux kernel support for the BeagleBone Black has been the most challenging part
 ### OS Installation
 Installed Ubuntu 14.04.03 (Trusty Tahr).
 * Changed password of `ubuntu` user
+* Connect to the internet via Ethernet
+* `sudo apt-get update; sudo apt-get upgrade`
 * `sudo apt-get install vim`
+* Created a `.vimrc` file, starting with [this template](http://vim.wikia.com/wiki/Example_vimrc).
+* Added `set background=dark`
+* Set tab-stops and shift-widths to 2, instead of 4.
 
 ### Shell Customization
 * Edited my .bashrc:
@@ -13,6 +18,12 @@ Installed Ubuntu 14.04.03 (Trusty Tahr).
     * Set the `VISUAL` environment variable to `vim`.
 
 ### Install ROS Jade
+Original notes can be found [here](http://wiki.ros.org/jade/Installation/UbuntuARM).
+* `sudo update-locale LANG=C LANGUAGE=C LC_ALL=C LC_MESSAGES=POSIX`
+* `sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu trusty main" > /etc/apt/sources.list.d/ros-latest.list'`
+* `wget https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -O - | sudo apt-key add -`
+* `sudo apt-get update`
+* `sudo apt-get install ros-jade-ros-base ros-jade-ackermann-msgs`
 
 ### Wifi Configuration
 * Edited `/etc/network/interfaces`.  Uncommented the lines configuring `wlan0`.  Set the SSID and password.
