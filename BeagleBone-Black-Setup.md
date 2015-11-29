@@ -7,6 +7,7 @@ Installed Ubuntu 14.04.03 (Trusty Tahr).
 * Changed password of `ubuntu` user
 * Connect to the internet via Ethernet
 * `sudo apt-get update; sudo apt-get upgrade`
+* `sudo apt-get install linux-image-3.8.13-bone79 linux-firmware-image-3.8.13-bone79`
 * `sudo apt-get install vim`
 * Created a `.vimrc` file, starting with [this template](http://vim.wikia.com/wiki/Example_vimrc).
 * Added `set background=dark`
@@ -27,12 +28,6 @@ Original notes can be found [here](http://wiki.ros.org/jade/Installation/UbuntuA
 
 ### Wifi Configuration
 * Edited `/etc/network/interfaces`.  Uncommented the lines configuring `wlan0`.  Set the SSID and password.
-
-### I/O Configuration
-* `sudo apt-get install device-tree-compiler`
-* `git clone https://github.com/cdsteinkuehler/beaglebone-universal-io.git`
-* `cd beaglebone-universal-io/`
-* `sudo make install`
 
 ### GPS Configuration
 * `sudo apt-get install gpsd`
