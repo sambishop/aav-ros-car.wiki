@@ -31,3 +31,9 @@ Original notes can be found [here](http://wiki.ros.org/jade/Installation/UbuntuA
 
 ### GPS Configuration
 * `sudo apt-get install gpsd`
+
+### I/O Configuration
+* `sudo apt-get install device-tree-compiler`
+* `git clone https://github.com/cdsteinkuehler/beaglebone-universal-io.git
+cd beaglebone-universal-io/`
+* `sudo make install`
