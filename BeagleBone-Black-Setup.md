@@ -1,6 +1,6 @@
 # Notes on OS installation, etc.
 
-Linux kernel support for the BeagleBone Black has been the most challenging part of this project.  Nearly all tutorials and documentation describe use of "capemgr", a kernel module that allows you to manipulate the device tree easily and dynamically.  However, capemgr hasn't been available since version 3.8.
+Linux kernel support for the BeagleBone Black has been the most challenging part of this project.  Nearly all tutorials and documentation describe use of "capemgr", a kernel module that allows you to easily manipulate the device tree at run-time.  However, capemgr hasn't been available since version 3.8.
 
 ### OS Installation
 Installed Ubuntu 14.04.03 (Trusty Tahr).
