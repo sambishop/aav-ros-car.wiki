@@ -8,7 +8,7 @@
 * `sudo apt-get install libgsl0-dev git screen`
 
 ## Setup Specific to the Desktop
-* `sudo apt-get install ros-indigo-desktop-full ros-indigo-ackermann-msgs ros-indigo-ros-control ros-indigo-gazebo-ros-control`
+* `sudo apt-get install ros-indigo-desktop-full ros-indigo-ackermann-msgs ros-indigo-ros-control ros-indigo-ros-controllers ros-indigo-gazebo-ros-control ros-indigo-hector-gazebo-plugins`
 
 ## Setup Specific to the ARM Notebook
 * `sudo apt-get install ros-indigo-ros-core ros-indigo-ackermann-msgs ros-indigo-tf2`
