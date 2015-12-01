@@ -5,8 +5,11 @@
   * Create a `.vimrc` file, starting with [this template](http://vim.wikia.com/wiki/Example_vimrc).
   * Add `set background=dark`
   * Set tab-stops and shift-widths to 2, instead of 4.
-* `sudo apt-get install ros-indigo-desktop-full ros-indigo-ackermann-msgs ros-indigo-ros-control`
+* `sudo apt-get install`
 * `sudo apt-get install libgsl0-dev git screen`
 
+## Setup Specific to the Desktop
+* `sudo apt-get install ros-indigo-desktop-full ros-indigo-ackermann-msgs ros-indigo-ros-control ros-indigo-gazebo-ros-control`
+
 ## Setup Specific to the ARM Notebook
-* `sudo apt-get install ros-indigo-tf2`
+* `sudo apt-get install ros-indigo-ros-core ros-indigo-ackermann-msgs ros-indigo-tf2`
