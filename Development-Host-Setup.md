@@ -6,6 +6,7 @@
   * Add `set background=dark`
   * Set tab-stops and shift-widths to 2, instead of 4.
 * `sudo apt-get install libgsl0-dev git screen`
+* Add `export VISUAL=vim` to `.bashrc`
 
 ## Setup Specific to the Desktop
 * `sudo apt-get install ros-indigo-desktop-full ros-indigo-ackermann-msgs ros-indigo-ros-control ros-indigo-ros-controllers ros-indigo-gazebo-ros-control ros-indigo-hector-gazebo-plugins`
