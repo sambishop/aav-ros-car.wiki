@@ -11,7 +11,7 @@ Installed Ubuntu 14.04.03 (Trusty Tahr).
 * `sudo apt-get install vim`
 * Created a `.vimrc` file, starting with [this template](http://vim.wikia.com/wiki/Example_vimrc).
 * Added `set background=dark`
-* Set tab-stops and shift-widths to 2, instead of 4.
+* Set tab-stops and shift-widths to 2 instead of 4.
 
 ### Shell Customization
 * Edited my .bashrc:
@@ -37,3 +37,8 @@ Original notes can be found [here](http://wiki.ros.org/indigo/Installation/Ubunt
 * `git clone https://github.com/cdsteinkuehler/beaglebone-universal-io.git
 cd beaglebone-universal-io/`
 * `sudo make install`
+
+### Remove/Disable Unnecessary Services
+* `sudo apt-get remove apache2 apache2-bin apache2-data`
+* `echo manual | sudo tee /etc/init/avahi-daemon.override`
+* `sudo apt-get remove avahi-daemon`
