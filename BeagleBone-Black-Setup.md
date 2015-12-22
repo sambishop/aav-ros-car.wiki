@@ -43,3 +43,9 @@ cd beaglebone-universal-io/`
 * `echo manual | sudo tee /etc/init/avahi-daemon.override`
 * `sudo apt-get remove avahi-daemon`
 * `sudo apt-get remove dnsmasq`
+
+### Setup and Install ROS Packages
+* Add `source /opt/ros/indigo/setup.bash` to .bashrc
+* `git clone https://github.com/sambishop/aav-ros-car.git`
+* `cd aav-ros-car/car_ws`
+* `sudo apt-get install g++ libgsl0-dev`
