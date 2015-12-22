@@ -42,3 +42,4 @@ cd beaglebone-universal-io/`
 * `sudo apt-get remove apache2 apache2-bin apache2-data`
 * `echo manual | sudo tee /etc/init/avahi-daemon.override`
 * `sudo apt-get remove avahi-daemon`
+* `sudo apt-get remove dnsmasq`
