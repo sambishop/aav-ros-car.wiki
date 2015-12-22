@@ -39,10 +39,9 @@ cd beaglebone-universal-io/`
 * `sudo make install`
 
 ### Remove/Disable Unnecessary Services
-* `sudo apt-get remove apache2 apache2-bin apache2-data`
+* `sudo apt-get remove apache2 apache2-bin apache2-data avahi-daemon dnsmasq rsync`
 * `echo manual | sudo tee /etc/init/avahi-daemon.override`
-* `sudo apt-get remove avahi-daemon`
-* `sudo apt-get remove dnsmasq`
+* `sudo apt-get remove `
 
 ### Setup and Install ROS Packages
 * Add `source /opt/ros/indigo/setup.bash` to .bashrc
