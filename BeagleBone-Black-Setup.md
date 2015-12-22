@@ -18,13 +18,13 @@ Installed Ubuntu 14.04.03 (Trusty Tahr).
     * Removed the username and hostname from the shell prompt.
     * Set the `VISUAL` environment variable to `vim`.
 
-### Install ROS Jade
-Original notes can be found [here](http://wiki.ros.org/jade/Installation/UbuntuARM).
+### Install ROS Indigo
+Original notes can be found [here](http://wiki.ros.org/indigo/Installation/UbuntuARM).
 * `sudo update-locale LANG=C LANGUAGE=C LC_ALL=C LC_MESSAGES=POSIX`
 * `sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu trusty main" > /etc/apt/sources.list.d/ros-latest.list'`
 * `wget https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -O - | sudo apt-key add -`
 * `sudo apt-get update`
-* `sudo apt-get install ros-jade-ros-base ros-jade-ackermann-msgs ros-jade-tf2`
+* `sudo apt-get install ros-indigo-ros-base ros-indigo-ackermann-msgs ros-indigo-tf2`
 
 ### Wifi Configuration
 * Edited `/etc/network/interfaces`.  Uncommented the lines configuring `wlan0`.  Set the SSID and password.
